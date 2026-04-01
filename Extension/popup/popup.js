@@ -3,10 +3,10 @@
 // Available scripts configuration - Script Manager as primary launcher
 const AVAILABLE_SCRIPTS = [
     {
-        name: 'Script-manager-fixed.js',
+        name: 'Script-manager.js',
         displayName: '⚡ Script Manager (Fixed)',
         description: 'Neon-themed script launcher with proper communication bridge',
-        filename: 'Script-manager-fixed.js',
+        filename: 'Script-manager.js',
         isPrimary: true
     },
     {
